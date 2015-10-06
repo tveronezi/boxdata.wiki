@@ -1,1 +1,3 @@
 Welcome to the boxdata wiki!
+
+[[lili|lala]]
